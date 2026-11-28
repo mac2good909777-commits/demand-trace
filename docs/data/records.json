@@ -7688,5 +7688,61 @@
   "priority": "C-持續觀察",
   "related": "經濟部投資台灣事務所",
   "sources": "https://udn.com/news/story/7240/9906331"
+ },
+ {
+  "recordDate": "2026-11-29 02:30",
+  "company": "福懋科技",
+  "ticker": "8131",
+  "eventDate": "2026-11-20",
+  "eventType": "擴產設廠",
+  "summary": "【回補】經濟部投資台灣事務所 11/20 通過福懋科技投資近 111.9 億元：雲林斗六廠區擴充 DDR4 等封測代工產能，並建置高階 IC 封測產線，新增 583 個本國就業機會。",
+  "reading": "監控區域內、金額大，本系統漏記 9 天。公布內容為斗六廠區內擴產，未載購地或租廠。與既載資本支出口徑是否重疊未查明。分數 78 維持。",
+  "label": "擴張",
+  "entry": "仍從承攬商與協力廠切入（百總工程 02-8227-1108）；另可問擴線期間的暫存與備料空間。",
+  "priority": "B-三個月內",
+  "related": "經濟部投資台灣事務所",
+  "sources": "https://udn.com/news/story/7240/9891613;https://udn.com/news/story/7241/9892302"
+ },
+ {
+  "recordDate": "2026-11-29 02:30",
+  "company": "盛發興食品",
+  "ticker": "未上市（統編24236759）",
+  "eventDate": "2026-11-20",
+  "eventType": "擴產設廠",
+  "summary": "【回補】經濟部投資台灣事務所 11/20 通過盛發興食品於雲林斗六興建新廠（常溫湯品）約 5.6 億元、新增 15 名本國員工。商工登記：實收資本 2,990 萬元，雲林縣斗六市榴中里民享街1號。",
+  "reading": "監控區域內新面孔。投資額約為實收資本的 19 倍。新廠基地是否已取得，公布內容未載。",
+  "label": "擴張",
+  "entry": "助理先查新廠基地與建照；未取得土地才是購置線索。",
+  "priority": "C-持續觀察",
+  "related": "經濟部投資台灣事務所",
+  "sources": "https://udn.com/news/story/7240/9891613"
+ },
+ {
+  "recordDate": "2026-11-29 02:30",
+  "company": "昶碩",
+  "ticker": "未上市（統編23954817）",
+  "eventDate": "2026-11-20",
+  "eventType": "擴產設廠",
+  "summary": "【回補】經濟部投資台灣事務所 11/20 通過昶碩於嘉義馬稠後產業園區興建智慧化工廠（高低壓配電盤、液位控制）。自由時報 8/1 載已開工動土、廠房約 1,768.58 坪、預計兩年內營運。投資金額報導未載。",
+  "reading": "監控區域內。土地已取得且已動工，不是買地線索；登記地在新北中和，遷產後原據點去向未載（區域外）。",
+  "label": "擴張",
+  "entry": "建廠期可問嘉義過渡倉儲需求；不主推土地。",
+  "priority": "C-持續觀察",
+  "related": "經濟部投資台灣事務所",
+  "sources": "https://udn.com/news/story/7240/9891613;https://news.ltn.com.tw/news/ChiayiCounty/paper/1764938"
+ },
+ {
+  "recordDate": "2026-11-29 02:30",
+  "company": "萬潤科技",
+  "ticker": "6187",
+  "eventDate": "2026-11-28",
+  "eventType": "財務調度",
+  "summary": "董事會決議取消對子公司聯潤科技的資金貸與額度 2 億元及背書保證額度 3 億元，原因：配合聯潤規劃辦理公開發行及申請上櫃，預先強化財務獨立性。同日另撤銷 11/10 庫藏股轉讓員工認股案。",
+  "reading": "不是不動產事件。聯潤 8 月公告向母公司承租苗栗竹南群義路69號部分廠區；上櫃籌備後是否自覓廠辦，公告未載，不推定。",
+  "label": "財務調度",
+  "entry": "併入萬潤既有轉介線，順帶問聯潤上櫃後的廠辦安排。",
+  "priority": "C-持續觀察",
+  "related": "聯潤科技（子公司）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=165627&SPOKE_DATE=20261128&COMPANY_ID=6187;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=165706&SPOKE_DATE=20261128&COMPANY_ID=6187;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=165734&SPOKE_DATE=20261128&COMPANY_ID=6187"
  }
 ]

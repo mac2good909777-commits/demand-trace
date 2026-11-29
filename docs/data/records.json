@@ -7744,5 +7744,19 @@
   "priority": "C-持續觀察",
   "related": "聯潤科技（子公司）",
   "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=165627&SPOKE_DATE=20261128&COMPANY_ID=6187;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=165706&SPOKE_DATE=20261128&COMPANY_ID=6187;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=165734&SPOKE_DATE=20261128&COMPANY_ID=6187"
+ },
+ {
+  "recordDate": "2026-11-30 02:30",
+  "company": "亞通利大能源",
+  "ticker": "6179",
+  "eventDate": "2026-11-19",
+  "eventType": "遷廠",
+  "summary": "【回補】上櫃亞通利大能源（6179）11/19 於嘉義縣馬稠後產業園區動土，投資約 4.4 億元興建綠能設備工廠，占地約 1 公頃，規劃將屏東生產據點完整遷至嘉義，預計 1 年多後完工量產。",
+  "reading": "監控區域內新面孔。已動土，不是買地線索。屏東原據點在監控區域外，去向未載。MOPS CO_ID=6179 近一年全文檢索未見嘉義土地取得公告，土地取得方式未查明。",
+  "label": "產能重配置",
+  "entry": "建廠約 1 年多的空窗，可問過渡倉儲或備料空間；公司代表號 02-86961585（台北汐止）。",
+  "priority": "C-持續觀察",
+  "related": "嘉義縣政府（動土典禮報導）",
+  "sources": "https://www.cna.com.tw/news/afe/202611190144.aspx"
  }
 ]

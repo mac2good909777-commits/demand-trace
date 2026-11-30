@@ -7814,5 +7814,19 @@
   "priority": "B-三個月內",
   "related": "品睿精密；億聯合科技；惠來產創；信邦電子；統一；和大工業",
   "sources": "https://www.ftnn.com.tw/news/600467 ; https://www.ctee.com.tw/news/20261127701471-430104 ; Google Drive xlsx 匯出（需求描述分頁）https://docs.google.com/spreadsheets/d/1W_7ab7fG9RuF9TYd-SIt710TxVt34aTAUfzLltmBkmg/edit"
+ },
+ {
+  "recordDate": "2026-12-01 02:30",
+  "company": "科林研發",
+  "ticker": "",
+  "eventDate": "2026-11-18",
+  "eventType": "擴產設廠",
+  "summary": "【回補】美商科林研發（Lam Research）11/18 於苗栗竹南舉行台灣技術中心動土，預計 2028 年啟用（自由財經）。另一網站報導投資約 3 億美元；自由財經頁面未載本中心金額，金額列未確認。土地取得方式、面積、園區與路名均未查得。",
+  "reading": "監控區域內名單外新面孔。已動土，不是買地線索。可看的是 2028 啟用前的施工期需求，以及研發中心帶進竹南的設備與材料協力廠（推論，尚無具名廠商）。",
+  "label": "擴張",
+  "entry": "施工期工務所、備料與暫存空間；先查統包營造廠是誰，再談需求。",
+  "priority": "C-持續觀察",
+  "related": "台積電（高層出席動土）",
+  "sources": "https://ec.ltn.com.tw/article/breakingnews/5645045;https://www.aiposthub.com/lam-research-zhunan-taiwan-tech-center-300m/"
  }
 ]

@@ -7982,5 +7982,19 @@
   "priority": "A-立即接觸",
   "related": "亞東預拌混凝土；盧有福",
   "sources": "https://data.gcis.nat.gov.tw/od/data/api/5F64D864-61CB-4D0D-8AD9-492047CC1EA6?$format=json&$filter=Business_Accounting_NO%20eq%2079953797"
+ },
+ {
+  "recordDate": "2026-12-03 02:30",
+  "company": "興富發(博元建設)",
+  "ticker": "2542",
+  "eventDate": "115/12/02",
+  "eventType": "取得資產",
+  "summary": "董事會通過博元建設以26.84億元購台中市南屯區永益段106、107地號，土地約13,049.58㎡(3,947坪)，每坪68萬；賣方自然人2人，議價，兩家估價27.4~27.6億，分五期付款，目的增加營業收入",
+  "reading": "建商取得開發用地，非工業用途；對工業地產僅屬南屯區土地行情參考，不是處分方需求。新聞尚無報導，屬重訊先行",
+  "label": "擴張",
+  "entry": "存參；不列監控名單。若永益段屬工業區／產專區邊緣再回頭看",
+  "priority": "C-持續觀察",
+  "related": "賣方自然人2人（未揭露）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=163150&SPOKE_DATE=20261202&COMPANY_ID=2542"
  }
 ]

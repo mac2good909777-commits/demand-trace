@@ -8192,5 +8192,61 @@
   "priority": "A-立即接觸",
   "related": "苗栗縣政府；潤弘精密工程（銅科土建，11/06 查得 31.96 億）；億光電子（中興路原廠賣方）",
   "sources": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xbm94Y3FLODdFaGIwOWlZY3ZpYmNWYzVmTWNNQVZHc2NzUlRzVFphdGRzTUpUYmpJaXR1MXZtT3l6WWZzUGgtTTk4YzRLdml1dkpfT09obmw?oc=5;https://news.google.com/rss/articles/CBMieEFVX3lxTE8wNkc5d3ZRQ0wzYWYwX2xMdHFJT1EtTndRRlc1dW9JeHdoOFJ0N1pwM0s1ZmlMM3RNR0F0cFl4SHQtWFp5ODFZNUhPVzYxSTRTbnFub2NXeXBBMnkwTVJSclUxV19lNEVVUUNMVDNjd0J3MmtIZVNTWQ?oc=5;https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sby13dmZLelZRRG9WWkJBS0pkbTFTLVM0Y2ZMWW5zQUdYZDZkLUdiNkpFN2lwT2RYSWlNQjJHMW4zbkxBYWtQa3RZMk5UTkZPdDhGeXhxVGZUOURnYmFr?oc=5"
+ },
+ {
+  "recordDate": "2026-12-09 02:45",
+  "company": "大統益",
+  "ticker": "1232",
+  "eventDate": "2026-12-08",
+  "eventType": "取得資產",
+  "summary": "第15款：115/12/08 董事會授權董事長於核定價格上限內購置台南市官田區土地，預計投資不超過 4 億元、自有資金，具體目的『擴建廠房使用』；本案尚在洽商、條件未定、投資日期視洽商進度。",
+  "reading": "五個月內第二張購地授權：115/07/30 中部 6.05 億建倉授權 90 天窗口已於 10/28 過期未執行；這次轉向台南官田本業擴廠（大統益本廠在台南），且用『購置』而非租地委建——對 11/10 行為對帳的兩種解讀，給了 (a)『會買』一個實例，但標的在監控區域外。中部倉需求未因此消失，只是不在本則。",
+  "label": "擴張",
+  "entry": "11/11 寄 ttet 那封信的追問理由：『官田擴廠已在洽地，中部美食家倉庫那條線是否同步重啟？』不承作官田（區域外）。",
+  "priority": "B-三個月內",
+  "related": "美食家食材通路（子公司）；彬彬木器（學田路 253 號出租人）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=150017&SPOKE_DATE=20261208&COMPANY_ID=1232"
+ },
+ {
+  "recordDate": "2026-12-09 02:45",
+  "company": "京元電子",
+  "ticker": "2449",
+  "eventDate": "2026-12-08",
+  "eventType": "擴產設廠",
+  "summary": "第20款：取得廠務設備 2 批，總金額 11.002 億元（每批平均 5.501 億），相對人玄通系統工程（非關係人），供營運及生產使用；未揭露廠址。",
+  "reading": "廠務設備＝新廠區或改裝廠區的機電主體，11 億級屬大型案場。對照 11/16 深研『2027 上半年產能只能來自既有廠區改裝或銅鑼／竹南現成廠房』，本筆支持『既有廠區改裝』那一支正在進行；地點未載，需電訪確認是銅鑼還是竹南。玄通亦為聯詠 8 月機電工程承攬商（經營進度 9/07 列），可作旁證窗口。",
+  "label": "擴張",
+  "entry": "助理電訪銅鑼廠務單位（勿打總機）時直接用本筆開場：『12/08 玄通那 11 億廠務是哪個廠區？改裝期間有沒有暫放設備／物料的需求？』",
+  "priority": "A-立即接觸",
+  "related": "玄通系統工程（廠務承攬）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=145355&SPOKE_DATE=20261208&COMPANY_ID=2449"
+ },
+ {
+  "recordDate": "2026-12-09 02:45",
+  "company": "矽品精密工業",
+  "ticker": "3711(日月光投控子公司)",
+  "eventDate": "2026-12-08",
+  "eventType": "上下游動態",
+  "summary": "日月光投控 115/12/08 代矽品公告取得營業用機器設備 1 批 11.76 億元，相對人萬潤科技（非關係人），事實發生日 115/12/07～12/08；同日代日月光半導體公告向帆宣取得廠務工程 4.6094 億元、代台灣福雷電子以使用權資產承租高雄仁武產業園區 J 坵塊 14,113.74 坪（20 年、6.52 億）、代 ISE Labs 購 San Jose 建物 1,650.88 坪（2,268 萬美元）。",
+  "reading": "矽品向萬潤一週兩筆（12/01 10.42 億＋12/08 11.76 億＝22.18 億），設備裝機持續＝新廠區（龜山友達廠 197 億、雲科）進入裝機期。集團同日四筆中，仁武租地屬區域外；監控區域相關的仍是矽品中部供給清單。萬潤自述『擴大協力廠體系而非自有廠房』⇒ 這 22 億訂單的外溢在萬潤的協力廠。",
+  "label": "擴張",
+  "entry": "供給線兩通電話照舊；萬潤轉介話術加入『矽品一週 22 億』。",
+  "priority": "A-立即接觸",
+  "related": "萬潤科技（名單內）；帆宣系統科技；高雄市政府（仁武租地出租人）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=173538&SPOKE_DATE=20261208&COMPANY_ID=3711;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=4&SPOKE_TIME=174128&SPOKE_DATE=20261208&COMPANY_ID=3711;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=174040&SPOKE_DATE=20261208&COMPANY_ID=3711"
+ },
+ {
+  "recordDate": "2026-12-09 02:45",
+  "company": "欣興",
+  "ticker": "3037",
+  "eventDate": "2026-12-08",
+  "eventType": "擴產設廠",
+  "summary": "董事會通過 116 年資本預算再增約 297 億元、總額約 891 億元，長交期設備預下訂單再增約 455 億元（本次合計約 752 億），目的『新建廠房並提升製程能力』；同日公告擬以日幣 14.09～15.67 億元處分 UNIMICRON JAPAN 全部股權予 MEIKO ELECTRONICS。",
+  "reading": "大擴產＋收掉日本子公司＝產能重配置。新建廠房地點未載；12/03 第二筆購地仍落湖口（就地補地），既有判讀『中部不在內』不變，但 891 億量體大，若再出購地授權須重看是否外溢中部。",
+  "label": "產能重配置",
+  "entry": "被動監看；出現第三筆土地授權或中部廠址才排接觸。",
+  "priority": "C-持續觀察",
+  "related": "MEIKO ELECTRONICS（日本子公司買方）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=173530&SPOKE_DATE=20261208&COMPANY_ID=3037;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=5&SPOKE_TIME=175415&SPOKE_DATE=20261208&COMPANY_ID=3037"
  }
 ]

@@ -8248,5 +8248,19 @@
   "priority": "C-持續觀察",
   "related": "MEIKO ELECTRONICS（日本子公司買方）",
   "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=173530&SPOKE_DATE=20261208&COMPANY_ID=3037;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=5&SPOKE_TIME=175415&SPOKE_DATE=20261208&COMPANY_ID=3037"
+ },
+ {
+  "recordDate": "2026-12-10 03:30",
+  "company": "千附精密",
+  "ticker": "6829",
+  "eventDate": "2026-12-03",
+  "eventType": "擴產設廠",
+  "summary": "嘉義馬稠後新廠時程更正：一期「2027 年首季完工、第二季取得使用執照」（原公司口徑為 2026 年第四季取照）；第二期廠房興建及營運時程「尚未定案」（原口徑為 2027Q1～2028Q4 建置、2029 年 1 月啟動）。同篇另載 2027 年訂單估雙位數成長。",
+  "reading": "同一個工地、同一家公司，使照時點在三個月內由 2026Q4 後移到 2027Q2＝後移兩個季度；而本系統 10/06 給千附加的『鏈壓力 +10』，依據正是『二期 2027Q1-2028Q4 建置首次確立』——這個依據本輪被公司自己撤回為『尚未定案』，該加分的基礎消失。兩件事要分開看：(a) 使照延後＝設備與裝機協力層的進場起算點後移兩季，原定 2026Q4 起遞件過早；(b) 一期施工延長＝工務所與備料倉的需求區間反而拉長，不是縮短。",
+  "label": "時程變更（後移兩季）",
+  "entry": "馬稠後周邊（太保／朴子／水上）1,000 坪級乾倉與工務所清單維持備件，但遞件時點由 2026Q4 對齊到 2027Q1；本體不重撥（2026-09-10 已得 NO）。",
+  "priority": "C-持續觀察",
+  "related": "千附實業（8383・母公司、潭子廠產權人）",
+  "sources": "https://www.chinatimes.com/realtimenews/20261203001120-260410;https://udn.com/news/story/7252/9742346;https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=84c66367-e014-47bc-a176-0f3004ba4026"
  }
 ]

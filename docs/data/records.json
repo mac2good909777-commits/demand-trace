@@ -8500,5 +8500,33 @@
   "priority": "C-持續觀察",
   "related": "岱維",
   "sources": "https://drive.google.com/file/d/1z6s3IPZ9BJ0qYtpLovdlamn2M9-5QTMN/view"
+ },
+ {
+  "recordDate": "2026-12-15 02:30",
+  "company": "友達",
+  "ticker": "2409",
+  "eventDate": "2026-12-14",
+  "eventType": "處分資產",
+  "summary": "12/14 重訊：董事會決議將桃園市龜山區華亞段139-1地號土地約4,147.14坪，以27.37億元（約66.0萬/坪，本系統以總價除以面積）售予關係人元太科技（原部分土地承租人），預計處分利益約17.53億元。元太同日公告購置並終止原2,169坪租約，買賣合約待雙方程序完成後簽訂。",
+  "reading": "標的在桃園，區域外。10/29法說稱資產活化告一段落後，仍有一筆『出租中的地賣給承租人』。可用的型態：承租人是最直接的買方。66.0萬/坪為龜山土地行情，不可套用到中部。分數85不變。",
+  "label": "資產活化",
+  "entry": "不為本則單獨打電話；接觸友達時順帶查證中部是否有出租給他人使用的土地（目前無任何公告佐證）。",
+  "priority": "C-持續觀察",
+  "related": "元太科技(8069)",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=160007&SPOKE_DATE=20261214&COMPANY_ID=2409;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=160145&SPOKE_DATE=20261214&COMPANY_ID=8069;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=160218&SPOKE_DATE=20261214&COMPANY_ID=8069"
+ },
+ {
+  "recordDate": "2026-12-15 02:30",
+  "company": "聯純科技",
+  "ticker": "6977",
+  "eventDate": "2026-12-14",
+  "eventType": "上下游動態",
+  "summary": "MoneyDJ 12/14：董事長許銘喬表示在手訂單已逾30億元創新高，主要工程逾百件、矽品佔逾8成（3個新建廠＋2個舊廠改建）；12/10董事會決議買回庫藏股60萬股（3.57%）。法人推估2027年營收挑戰40億元，公司同日公告澄清：屬媒體推估及市場觀點。",
+  "reading": "在手訂單是董事長說法，可用；40億是法人推估且公司已澄清，不可對客戶引用。工程量放大使『人往哪裡坐、料放哪裡』更值得當面問。分數96不變。",
+  "label": "擴張",
+  "entry": "04-2350-3937 轉 #303：用在手訂單逾30億開場，問廠辦與倉儲需求（買或租、坪數、區域、時程）。",
+  "priority": "A-立即接觸",
+  "related": "矽品精密工業",
+  "sources": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f9e70167-2c24-45c7-87f8-d72b36a0a480;https://tw.stock.yahoo.com/news/%E6%98%8E%E5%B9%B4%E7%87%9F%E6%94%B6%E6%8C%91%E6%88%B040%E5%84%84%E5%A4%A7%E9%97%9C-%E8%81%AF%E7%B4%94-%E4%BB%A5%E5%85%AC%E5%91%8A%E7%82%BA%E6%BA%96-064100429.html"
  }
 ]

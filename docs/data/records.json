@@ -8584,5 +8584,19 @@
   "priority": "高",
   "related": "聯純科技(6977)；明傳產業園區；力山工業(1515)；正達國際光電(3149)；中國石油化學工業開發(1314)；頌勝科技(7768)；裕山環境工程(7715)；京元電子(2449)",
   "sources": "docs/data/watchlist.json（142 檔 next 欄）; docs/data/records.json; Google 試算表「需求軌跡監控紀錄」經營進度／需求描述／觀察名單三分頁（Drive xlsx 匯出解析）: https://docs.google.com/spreadsheets/d/1W_7ab7fG9RuF9TYd-SIt710TxVt34aTAUfzLltmBkmg/edit"
+ },
+ {
+  "recordDate": "2026-12-15 17:06",
+  "company": "景碩",
+  "ticker": "3189",
+  "eventDate": "2026-12-14",
+  "eventType": "擴產設廠",
+  "summary": "115/12/14（發言17:48，符合第20款）董事長核決，向WINTAKE INTERNATIONAL LIMITED（非關係人）訂購機器設備一批，總額991,413仟元（約9.91億元），供生產用，尚未取得估價報告。",
+  "reading": "距12/09同一相對人（WINTAKE INTERNATIONAL）11.0907億元訂單僅5日，再追加9.91億元，12月累計逾21億元設備訂購，產能擴充動作密集。廠址未載（景碩主廠區在桃園楊梅/新屋），區域外，僅作為載板擴產熱度旁證，不主動接觸。",
+  "label": "擴張",
+  "entry": "被動監看。",
+  "priority": "C-持續觀察",
+  "related": "WINTAKE INTERNATIONAL",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=174838&SPOKE_DATE=20261214&COMPANY_ID=3189;https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
  }
 ]

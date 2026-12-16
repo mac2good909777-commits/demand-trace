@@ -8626,5 +8626,33 @@
   "entry": "①**不接觸錼創本體**（9/7 助理撥 037-586610 已得 NO，且本體現在沒有餘力談空間）；②**把富采光電列為這條線的對口，但現在不打**——要等公告出現再打，否則無事由；③季度回查 MOPS 6854 與 3714 的租賃範圍變更公告，**看到「減」或「退」字樣即升級並立刻通知現傑**（竹南科學園區 3,171 坪無塵室在此區域屬稀有標的，接手者會是光通訊、矽光子或封測側）。\n**租金錨點（本輪再確認可用）**：竹南科學園區無塵室每坪月租 700～1,000 元（208.3 萬＋19.5 萬 ÷ 3,171 坪≈**719 元／坪／月**），對照台中港科產 350～600 元——這是勸北部客戶南移最具體的成本差。",
   "related": "三星(最大股東逾22.66%・兩檔創投基金・一席董事)；晶元光電／富采投控(3714・股東兼房東)；富采光電(出租人・名單內・本線真正對口)；友達(2409・名單內)；光寶科技(4.2%)；宋學仁(5.35%)；李允立(創辦人3.8%)；錸寶科技(換股結盟)",
   "sources": "https://statementdog.com/analysis/6854 ; https://winvest.tw/Stock/Symbol/Comment/6854 ; https://winvest.tw/News/Detail/94143 ; https://histock.tw/stock/6854/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8 ; https://tw.stock.yahoo.com/quote/6854.TW/revenue ; https://ec.ltn.com.tw/article/breakingnews/3970097 ; https://www.wealth.com.tw/articles/3b47cca6-34a9-448f-92af-2d5c1cd9688d ; https://meet.bnext.com.tw/articles/view/49250 ; https://news.cnyes.com/news/id/4820829 ; https://ec.ltn.com.tw/article/paper/1288771"
+ },
+ {
+  "recordDate": "2026-12-16 17:12",
+  "company": "矽品精密工業",
+  "ticker": "3711(日月光投控子公司)",
+  "eventDate": "2026-12-15",
+  "eventType": "擴產設廠",
+  "summary": "日月光投控115/12/15代子公司矽品精密工業連發三則第20款：①取得營業用機器設備62批、總額10.0022億元，相對人竑騰科技（非關係人，事實發生115/7/29~12/15，總經理核決）；②取得廠務工程，總金額19.25622億元，相對人勝義發營造（非關係人），契約期間115/9/25~117/12/31；③代Siliconware Precision Malaysia Sdn. Bhd.取得廠務工程5.42387億元，相對人UNITED PURIFICATION TECHNOLOGY (M) SDN. BHD.（非關係人），契約期間115/9/8~116/8/31。台灣兩筆合計約29.258億元。",
+  "reading": "矽品台灣廠務工程再添一紙19.26億（相對人勝義發營造，契約長達至117年底，跨逾兩年），與既有中部（雲科斗六、中科二林）擴產敘事一致；馬來西亞廠同步擴充淨化設備工程，顯示集團全球封測產能同步擴張。惟本筆廠務工程未載明確切廠址，暫列既有矽品中部供給觀察清單，待後續重訊或現場確認是否落在雲科／二林／竹南既有基地。",
+  "label": "擴張",
+  "entry": "供給線維持既有兩通電話；追蹤是否後續有具體廠址揭露，若落中部需同步更新供給清單。",
+  "priority": "A-立即接觸",
+  "related": "竑騰科技；勝義發營造；UNITED PURIFICATION TECHNOLOGY (M) SDN. BHD.",
+  "sources": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+ },
+ {
+  "recordDate": "2026-12-16 17:12",
+  "company": "欣興",
+  "ticker": "3037",
+  "eventDate": "2026-12-15",
+  "eventType": "擴產設廠",
+  "summary": "欣興115/12/15連發三則取得機器設備公告（董事長核決，供生產用，均非關係人）：①達航科技，總額13.8355億元（事實發生115/3/2~12/15）；②WINTAKE INTERNATIONAL LIMITED，總額21.5479214億元（115/7/9~12/15）；③TAKEWIN INTERNATIONAL (HK) LIMITED，總額10.4661742億元（115/8/27~12/15）。三筆合計約45.8496億元。",
+  "reading": "延續12/08『116年資本預算再增297億、總額891億，目的新建廠房並提升製程能力』的既定擴產敘事，本日三筆設備合計近46億，為資本支出落地的具體裝機動作；未揭露廠址，仍待後續購地或廠房授權公告確認是否外溢至中部。",
+  "label": "擴張",
+  "entry": "被動監看；若出現新廠址授權或中部標的再行排入接觸序列。",
+  "priority": "C-持續觀察",
+  "related": "達航科技；WINTAKE INTERNATIONAL LIMITED；TAKEWIN INTERNATIONAL (HK) LIMITED",
+  "sources": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
  }
 ]

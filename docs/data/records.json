@@ -8626,5 +8626,61 @@
   "entry": "①**不接觸錼創本體**（9/7 助理撥 037-586610 已得 NO，且本體現在沒有餘力談空間）；②**把富采光電列為這條線的對口，但現在不打**——要等公告出現再打，否則無事由；③季度回查 MOPS 6854 與 3714 的租賃範圍變更公告，**看到「減」或「退」字樣即升級並立刻通知現傑**（竹南科學園區 3,171 坪無塵室在此區域屬稀有標的，接手者會是光通訊、矽光子或封測側）。\n**租金錨點（本輪再確認可用）**：竹南科學園區無塵室每坪月租 700～1,000 元（208.3 萬＋19.5 萬 ÷ 3,171 坪≈**719 元／坪／月**），對照台中港科產 350～600 元——這是勸北部客戶南移最具體的成本差。",
   "related": "三星(最大股東逾22.66%・兩檔創投基金・一席董事)；晶元光電／富采投控(3714・股東兼房東)；富采光電(出租人・名單內・本線真正對口)；友達(2409・名單內)；光寶科技(4.2%)；宋學仁(5.35%)；李允立(創辦人3.8%)；錸寶科技(換股結盟)",
   "sources": "https://statementdog.com/analysis/6854 ; https://winvest.tw/Stock/Symbol/Comment/6854 ; https://winvest.tw/News/Detail/94143 ; https://histock.tw/stock/6854/%E8%B2%A1%E5%8B%99%E5%A0%B1%E8%A1%A8 ; https://tw.stock.yahoo.com/quote/6854.TW/revenue ; https://ec.ltn.com.tw/article/breakingnews/3970097 ; https://www.wealth.com.tw/articles/3b47cca6-34a9-448f-92af-2d5c1cd9688d ; https://meet.bnext.com.tw/articles/view/49250 ; https://news.cnyes.com/news/id/4820829 ; https://ec.ltn.com.tw/article/paper/1288771"
+ },
+ {
+  "recordDate": "2026-12-17 02:30",
+  "company": "台達電",
+  "ticker": "2308",
+  "eventType": "取得資產",
+  "label": "擴張",
+  "priority": "B-三個月內",
+  "related": "天力離岸風電(6793)；信義全球資產管理",
+  "summary": "12/16 重訊：向非關係人天力離岸承租台中市龍井區環港路235號建物約8,899坪（29,417㎡），116/01/01～120/12/31，月租約978.89萬元（含稅），使用權資產約5.09億元；經紀人信義全球資產，經紀費約490萬元。天力公告另載租賃範圍含基地約65,488㎡（約19,810坪）及部分堆場、免租期3個月、滿3年可提前終止、須台中港務分公司同意轉租。",
+  "reading": "台中港區一次吃下近9千坪現成廠房＝AI電源／散熱產能外溢到海線。月租除以建物坪約1,100元/坪（本系統計算；租金含堆場與基地，不可當純廠房行情）。此案需求已由信義成交，看的是下一步：周邊倉儲、協力廠落腳。",
+  "entry": "不推銷本案；以台中港／龍井一帶供應商與倉儲需求切入台達台中廠務。",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=160754&SPOKE_DATE=20261216&COMPANY_ID=2308;https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5b7a1b5b-f068-4ba4-9e66-35a2b6038187",
+  "eventDate": "2026-12-16"
+ },
+ {
+  "recordDate": "2026-12-17 02:30",
+  "company": "天力離岸風電",
+  "ticker": "6793",
+  "eventType": "其他",
+  "label": "資產活化",
+  "priority": "B-三個月內",
+  "related": "台達電(2308)",
+  "summary": "12/16 重訊：董事會通過將台中市龍井區環港路之全部廠房及部分堆場轉租台達電，5年、月租978.89萬元含稅、免租期3個月。標的屬臺中港工業專業區(II)約21公頃投資興建暨租賃經營契約。",
+  "reading": "自用葉片廠整廠轉為收租。公告只寫轉租『部分堆場』，其餘堆場是否閒置、可否再分租＝唯一可切入處（未查證）。另有現金增資展延、12/16董事會決議買回庫藏股。",
+  "entry": "問剩餘堆場／土地是否分租，須符合港區產業限制並經港務公司同意。",
+  "sources": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5b7a1b5b-f068-4ba4-9e66-35a2b6038187",
+  "eventDate": "2026-12-16"
+ },
+ {
+  "recordDate": "2026-12-17 02:30",
+  "company": "天恩粉圓",
+  "ticker": "未上市(六角2732子公司)",
+  "eventType": "取得資產",
+  "label": "擴張",
+  "priority": "B-三個月內",
+  "related": "璟鋒實業（賣方）；六角(2732)；台灣房屋（經紀）",
+  "summary": "12/16 重訊（六角代公告）：董事會決議向璟鋒實業取得彰化縣北斗鎮北工段105、106、107地號土地670.47坪及財神路10號建物839.18坪，授權總額不超過1.5億元；估價1.5112億元；經紀人台灣房屋、費用2%。尚未簽約。",
+  "reading": "食品廠擴產自購現成廠房。上限1.5億除以地坪約22.4萬/坪（含建物，本系統計算）＝北斗工業區行情參考。買方需求已滿足、經紀已定。",
+  "entry": "不爭本案；日後問原址去留與倉儲需求。",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=145849&SPOKE_DATE=20261216&COMPANY_ID=2732",
+  "eventDate": "2026-12-16"
+ },
+ {
+  "recordDate": "2026-12-17 02:30",
+  "company": "璟鋒實業",
+  "ticker": "未上市(統編22502082)",
+  "eventType": "處分資產",
+  "label": "觀察中",
+  "priority": "A-立即接觸",
+  "related": "天恩粉圓（買方）",
+  "summary": "12/16 六角代天恩粉圓公告：天恩擬以不超過1.5億元買下彰化縣北斗鎮財神路10號廠房（土地670.47坪、建物839.18坪），賣方璟鋒實業。公開公司資料顯示璟鋒登記地址即財神路10號、負責人陳資文、資本額1,000萬元、有工廠登記。尚未簽約。",
+  "reading": "賣掉的是自己的登記廠址＝交廠前後要嘛另找廠房、要嘛收掉。兩者都是機會（安置或其餘資產處分），但目前無任何公開資料可判斷是哪一種。",
+  "entry": "親訪或致函財神路10號：交廠時程、是否續營、要找多大的廠。",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=145849&SPOKE_DATE=20261216&COMPANY_ID=2732;https://www.alphaloan.co/company/zh/22502082",
+  "eventDate": "2026-12-16"
  }
 ]

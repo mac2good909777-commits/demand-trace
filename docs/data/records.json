@@ -9298,5 +9298,61 @@
   "priority": "中",
   "related": "大立光（買方）／臺固聯合／張振海／科宏聯合／張絹惠／陳勝富／興光熱處理廠／長瑜企業",
   "sources": "固而美精科東路 10 號地址與本業（採購平台公司介紹）：https://trade.1111.com.tw/Comp_Info.aspx?vNo=12962；大立光購入精科一路 8、10 號 30.8 億（賣方科宏工業）：https://money.udn.com/money/story/5635/9846306；大立光點交節奏（西屯亞泰冷藏廠區・清空後一到兩週移交）：https://www.mirrormedia.mg/story/20260921fin005；西屯台中工業區要價三筆：https://www.rakuya.com.tw/sell_item/info?ehid=035498307615346、https://www.sinyi.com.tw/buy/house/3974VZ、https://www.sinyi.com.tw/buy/house/4803WS"
+ },
+ {
+  "company": "大統益",
+  "ticker": "1232",
+  "eventDate": "2026-12-22",
+  "eventType": "取得資產",
+  "summary": "12/22 公告取得台南市官田區二鎮段二鎮小段土地約 2,913.68 坪，總價 4 億元（約 13.7 萬/坪），賣方保瑞藥業（非關係人），估價 長興 4.137 億，經紀費 420 萬，目的擴建廠房。為 12/08 董事會授權（≤4 億）之執行，僅 14 天成交。",
+  "reading": "授權到執行 14 天；地點在台南（區域外）。對照 7/30 中部 6.05 億倉庫授權 90 天過期未執行。本次證實大統益會買地，且走仲介（第一太平戴維斯）。中部倉需求仍待確認。",
+  "label": "擴張",
+  "entry": "不承作官田；追問中部美食家倉是否重啟（買／租地委建／長租），並以官田成交行情作為對照。",
+  "priority": "B-三個月內",
+  "related": "保瑞藥業（賣方）；第一太平戴維斯（經紀）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=170559&SPOKE_DATE=20261222&COMPANY_ID=1232",
+  "recordDate": "2026-12-23 02:30"
+ },
+ {
+  "company": "保瑞藥業",
+  "ticker": "6472",
+  "eventDate": "2026-12-22",
+  "eventType": "處分資產",
+  "summary": "12/22 董事會通過處分台南官田區二鎮段閒置土地 9,632 ㎡（約 2,913.68 坪）予大統益，4 億元，預計處分利益約 2.7 億，目的活化資產；估價 戴德梁行 3.963 億。",
+  "reading": "名單外、區域外（台南）；賣方自述『閒置土地』，C 線標高重要度。保瑞他處是否尚有閒置資產待查（未證實）。",
+  "label": "資產活化",
+  "entry": "存參；有機會再問其他廠區閒置資產。",
+  "priority": "C-持續觀察",
+  "related": "大統益（買方）；第一太平戴維斯（經紀）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=181804&SPOKE_DATE=20261222&COMPANY_ID=6472",
+  "recordDate": "2026-12-23 02:30"
+ },
+ {
+  "company": "中砂",
+  "ticker": "1560",
+  "eventDate": "2026-12-22",
+  "eventType": "取得資產",
+  "summary": "12/22 董事會授權董事長評估、洽談土地及廠房購置，上限 25 億元，自有資金＋銀行融資，目的產能擴充；標的、金額、地點均未定。",
+  "reading": "名單外；公告未載地點，WebSearch 未查到區位（已知竹南科學園區 20 億投資案為另案）。是否在監控區域未證實，列觀察，不建檔。",
+  "label": "擴張",
+  "entry": "後續待重訊補充地點再評估；若在中彰投再建檔。",
+  "priority": "C-持續觀察",
+  "related": "",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=173134&SPOKE_DATE=20261222&COMPANY_ID=1560",
+  "recordDate": "2026-12-23 02:30"
+ },
+ {
+  "company": "信邦電子",
+  "ticker": "3023",
+  "eventDate": "2026-12-22",
+  "eventType": "擴產設廠",
+  "summary": "12/22 補充公告：銅鑼科學園區租地委建（4/23 董事會，預計 43 億）已與兆申機電簽機電工程合約 13.77 億元。",
+  "reading": "建廠進入實質施工，可接觸其供應鏈與協力廠評估苗栗銅鑼周邊廠房、土地需求。",
+  "label": "擴張",
+  "entry": "維持原追蹤。",
+  "priority": "B-三個月內",
+  "related": "兆申機電工程（非關係人）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=134450&SPOKE_DATE=20261222&COMPANY_ID=3023",
+  "recordDate": "2026-12-23 02:30"
  }
 ]

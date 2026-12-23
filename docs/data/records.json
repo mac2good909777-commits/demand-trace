@@ -9424,5 +9424,33 @@
   "related": "頌勝科技(7768)（同為CMP耗材鏈、我方名單內）；智勝科技（頌勝子公司）",
   "sources": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2fecff3c-4b4d-41bf-abb0-95f1221ab883 ; https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%B8%AD%E7%A0%82%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E6%8E%88%E6%AC%8A%E8%91%A3%E4%BA%8B%E9%95%B7%E8%BE%A6%E7%90%86%E5%9C%9F%E5%9C%B0%E5%8F%8A%E5%BB%A0%E6%88%BF%E8%B3%BC%E7%BD%AE%E8%A9%95%E4%BC%B0%E5%8F%8A%E6%B4%BD%E8%AB%87%E7%9B%B8%E9%97%9C%E4%BA%8B%E5%AE%9C-101204801.html ; https://tw.stock.yahoo.com/news/%E4%B8%AD%E7%A0%82%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E8%B3%BC%E7%BD%AE%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E5%B3%BD%E5%8D%80%E5%85%A9%E7%AD%86%E7%87%9F%E6%A5%AD%E7%94%A8%E4%B8%8D%E5%8B%95%E7%94%A2-%E4%B8%8A%E9%99%905-4%E5%84%84%E5%85%83-015600906.html ; https://www.ctee.com.tw/news/20260713700200-439901 ; https://www.ctee.com.tw/news/20261222700188-439901 ; https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a6b04f68-57da-4830-ae21-86288624731d",
   "recordDate": "2026-12-23"
+ },
+ {
+  "company": "北極星藥業-KY",
+  "ticker": "6550",
+  "eventDate": "2026-12-23",
+  "eventType": "處分資產",
+  "summary": "12/23 董事會通過子公司霖揚生技製藥處分苗栗縣竹南鎮科研路27號廠房，建築面積27,668.43㎡（約8,369.70坪），總額12.5億元（含稅），預計處分利益約2.5億；買方台灣杜邦（Qnity Electronics全資子公司，非關係人）；高力國際估價11.42億（含稅），議價高於估價；目的『資產活化』；經紀人『依合約規定』（有經紀介入）。同日另公告美國DesigneRx廠停產並移轉租約。",
+  "reading": "竹南新廠賣出＋美國廠停產＝集團收縮／資產重整（2026/03已決議關閉南科廠並減資50%，2025稅後虧損39.27億）。換算約14.9萬元/建坪（含稅，僅建物面積，土地未揭露）。處分方搬遷／安置需求自簽約起跑；北極星竹南新廠原為擴建針劑與GLP-1 API產線，賣出後其生產據點去留未明（未證實）。",
+  "label": "收縮",
+  "entry": "①處分方：問霖揚竹南廠交付時程、搬遷／租回、南科廠（台南，區外）與其他閒置資產是否另案處分 ②買方台灣杜邦已是A級監控：竹南科研路27號為第二處據點（N9在科西一路12號），擴產版圖加大",
+  "priority": "A-立即接觸",
+  "related": "台灣杜邦（買方）；高力國際（估價）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=193008&SPOKE_DATE=20261223&COMPANY_ID=6550 ; https://money.udn.com/money/story/5612/9958650",
+  "recordDate": "2026-12-24 02:50"
+ },
+ {
+  "company": "台灣杜邦",
+  "ticker": "未上市(Qnity Electronics NYSE:Q全資子公司)",
+  "eventDate": "2026-12-23",
+  "eventType": "取得資產",
+  "summary": "12/23 北極星藥業-KY子公司霖揚公告，以12.5億元（含稅）把竹南鎮科研路27號廠房（建築8,369.70坪）賣給台灣杜邦；買方原已持有竹南科學園區N9廠（科西一路12號，2026/03以20億購自富采）。",
+  "reading": "連續購置：9個月內竹南兩筆合計32.5億，兩案均為『買現成廠房』而非自建＝竹南一帶現成大型廠房是其擴產捷徑。第二筆用途未揭露（可能擴產、倉儲或原廠承接），非N9同址。",
+  "label": "擴張",
+  "entry": "持續供件竹南／頭份大型現成廠房（建物5,000坪以上、可快速交屋）；探詢科研路27號接手後是否需周邊倉儲、協力廠用地",
+  "priority": "A-立即接觸",
+  "related": "北極星藥業-KY／霖揚生技（賣方）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=193008&SPOKE_DATE=20261223&COMPANY_ID=6550 ; https://money.udn.com/money/story/5612/9958650",
+  "recordDate": "2026-12-24 02:50"
  }
 ]

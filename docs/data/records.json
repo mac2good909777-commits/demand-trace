@@ -9494,5 +9494,33 @@
   "related": "聯純科技(6977)；聖暉工程科技(5536)；鑽全實業(1527)；矽品精密工業／日月光投控(3711)；大立光(3008)",
   "sources": "https://www.sinyi.com.tw/buy/house/6061UF ; https://www.ctee.com.tw/news/20261002700190-439901 ; https://udn.com/news/story/7240/9788518 ; https://uanalyze.com.tw/articles/3445145672 ; https://news.cnyes.com/news/id/6313351 ; https://www.acter.com.tw/investors/financial-report/company-profile ; Google Drive 試算表（三分頁 xlsx 全量解析）https://docs.google.com/spreadsheets/d/1W_7ab7fG9RuF9TYd-SIt710TxVt34aTAUfzLltmBkmg/edit",
   "recordDate": "2026-12-24 03:0x 雲端輪"
+ },
+ {
+  "company": "欣銓",
+  "ticker": "3264",
+  "eventDate": "2026-12-24",
+  "eventType": "取得資產",
+  "label": "擴張",
+  "priority": "A-立即接觸",
+  "related": "全智科技（欣銓100%子公司，同步授權購置）",
+  "summary": "12/24 董事會通過調整原授權總經理接洽協商購置不動產之額度上限（金額未揭露），理由：近期不動產行情波動、原授權額度不敷實際執行。此前授權軌跡：4/29 子公司全智科技授權董事長購置（新竹、桃園、苗栗）；6/11 欣銓授權總經理購置（桃園、新竹、苗栗或中部各縣市）；10/21 全智取得新竹產業園區租賃案；11/20 全智上調董事長額度（標的評估規模擴大、配合中長期產能）；12/24 欣銓本體上調。",
+  "reading": "連續購置型買方：六個月內母子公司合計 4 次授權／上調，且兩次明說行情上漲追不上授權額度＝已在看標的、價格卡關，未成交。地點含苗栗與『中部各縣市』，落在監控區域。授權額度屬機密，須電訪才知道。",
+  "entry": "買方切入：先以『苗栗／中部 半導體測試廠房（可承接無塵、重載）』提供現成標的；問授權是買廠房或土地、坪數與時程。",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=162121&SPOKE_DATE=20261224&COMPANY_ID=3264;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=135553&SPOKE_DATE=20260611&COMPANY_ID=3264;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=172305&SPOKE_DATE=20260429&COMPANY_ID=3264;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=145711&SPOKE_DATE=20261120&COMPANY_ID=3264;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=182357&SPOKE_DATE=20261021&COMPANY_ID=3264",
+  "recordDate": "2026-12-25 02:30"
+ },
+ {
+  "company": "保盛藥業(保瑞子公司)",
+  "ticker": "6472",
+  "eventDate": "2026-12-24",
+  "eventType": "處分資產",
+  "label": "資產活化",
+  "priority": "C-持續觀察",
+  "related": "周加股份有限公司（買方）；第一太平戴維斯（經紀）",
+  "summary": "12/24 補充公告：桃園市中壢區東園路17號廠房（土地1,849.18坪、建物3,252.10坪）以 8.5 億元售周加股份，已完成過戶並簽訂五年回租；預計處分利益 1.14 億，估價 戴德梁行 8.507 億；9/7 董事會通過。",
+  "reading": "區域外（桃園中壢）。售後回租五年＝賣廠保留營運，屬資產活化而非收縮；與 12/22 保瑞賣官田土地予大統益同屬保瑞集團釋出閒置資產。",
+  "entry": "存參；追問保瑞在中部是否有其他閒置資產。",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=170030&SPOKE_DATE=20261224&COMPANY_ID=6472",
+  "recordDate": "2026-12-25 02:30"
  }
 ]

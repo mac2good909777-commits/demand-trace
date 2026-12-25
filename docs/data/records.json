@@ -9522,5 +9522,47 @@
   "entry": "存參；追問保瑞在中部是否有其他閒置資產。",
   "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=170030&SPOKE_DATE=20261224&COMPANY_ID=6472",
   "recordDate": "2026-12-25 02:30"
+ },
+ {
+  "recordDate": "2026-12-25 17:12",
+  "company": "京元電子",
+  "ticker": "2449",
+  "eventDate": "2026-12-24",
+  "eventType": "取得資產",
+  "summary": "代子公司KYEC Singapore Pte. Ltd.公告取得廠務設備，交易單位150批，每單位均價新台幣15,381,980元，總金額新台幣2,307,296,959元（約23.07億）；交易相對人BRAVE LOONG ENGINEERING PTE LTD（非關係人），事實發生日114/12/29～115/12/24，議價、按市場行情，決策單位總經理室暨董事長室。",
+  "reading": "延續京元電子新加坡廠能設備常態性採購節奏（8/25、9/7、9/10、11/26皆同類），與苗栗銅鑼廠四期無直接關聯，屬海外產能、非中部土地/廠房需求訊號，純存參。",
+  "label": "擴張",
+  "entry": "暫不觸發中部土地動作；持續列管京元電子銅鑼廠四期後續土地/廠房需求與竹南舊廠區是否因新廠開出而釋出。",
+  "priority": "C-持續觀察",
+  "related": "BRAVE LOONG ENGINEERING PTE LTD（新加坡設備商，非中部地產標的）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=142733&SPOKE_DATE=20261224&COMPANY_ID=2449"
+ },
+ {
+  "recordDate": "2026-12-25 17:12",
+  "company": "日月光投控（代子公司矽品精密工業）",
+  "ticker": "3711",
+  "eventDate": "2026-12-24",
+  "eventType": "上下游動態",
+  "summary": "代子公司矽品精密工業(股)公司公告取得廠務工程，契約相對人中源機電顧問股份有限公司（非關係人，亦為本名單觀察企業），總金額新台幣504,026,500元，契約期間115/12/17～117/12/31，供生產及營運用，核決層級總經理。",
+  "reading": "中源機電顧問為本名單同時列管的機電工程承包商，此案顯示其持續承接日月光/矽品精密機電工程業務；矽品本身未新增揭露土地/廠房，僅為既有廠房機電工程發包。",
+  "label": "觀察中",
+  "entry": "可透過中源機電顧問追問其在中部承接的廠務工程案場分布，間接掌握矽品/日月光中部廠房機電升級動態與是否牽動新增用地需求。",
+  "priority": "C-持續觀察",
+  "related": "中源機電顧問股份有限公司（本名單觀察企業・機電工程承包商）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=161124&SPOKE_DATE=20261224&COMPANY_ID=3711"
+ },
+ {
+  "recordDate": "2026-12-25 17:12",
+  "company": "景碩",
+  "ticker": "3189",
+  "eventDate": "2026-12-24",
+  "eventType": "擴產設廠",
+  "summary": "本公司訂購機器設備公告，事實發生日115/8/25～115/12/24，累計訂單總金額新台幣1,615,416仟元（約16.15億），交易相對人Nikko-Materials Co., Ltd.（非關係人），比價及議價，依核決權限辦理；公告未揭露裝機廠址。",
+  "reading": "延續景碩11/25（藤華精密機械5.47億）、12/09（Wintake 11.09億）、12/21（20.23億＋資本支出146.5億）一連串設備採購節奏，資本支出持續放量，但本次同未載明裝機廠址，暫無法判斷是否落地既有廠區或新據點。",
+  "label": "擴張",
+  "entry": "持續列管景碩設備訂購與資本支出節奏，待其下一次廠址揭露（如幼獅廠擴產細節）再評估是否涉中部土地需求。",
+  "priority": "B-三個月內",
+  "related": "Nikko-Materials Co., Ltd.（設備商，非地產標的）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=190427&SPOKE_DATE=20261224&COMPANY_ID=3189"
  }
 ]

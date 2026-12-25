@@ -9522,5 +9522,19 @@
   "entry": "存參；追問保瑞在中部是否有其他閒置資產。",
   "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=170030&SPOKE_DATE=20261224&COMPANY_ID=6472",
   "recordDate": "2026-12-25 02:30"
+ },
+ {
+  "company": "順德",
+  "ticker": "2351",
+  "eventDate": "2026-12-25",
+  "eventType": "擴產設廠",
+  "label": "擴張",
+  "priority": "A-立即接觸",
+  "related": "冠好南投廠（2021 年購入，備用廠）",
+  "summary": "經濟日報 12/25：順德在彰化、南投物色建廠用地，明年資本支出初估約 17 億元（新廠建置、既有廠區整建、均熱片擴產）。8/25 法說整理：興建新廠房未來可能需約 10 億元土地購置支出，不排除募資。MOPS 今年無不動產公告。",
+  "reading": "尚未成交的明確買方（新聞先行，待重訊確認）。需求起因是均熱片需要新廠房空間；彰化總部旁新廠 2028 年才完工，南投、彰化仍在找地。",
+  "entry": "買方切入：備彰化、南投（含南崗）工業地與可先用的現成廠房；先查總管理處窗口，問坪數、分區、時程。",
+  "sources": "https://money.udn.com/money/story/5607/9962663;https://blog.fugle.tw/post/earnings-call-2351-2026-08-25;https://money.udn.com/money/story/5710/9518166;https://www.ctee.com.tw/news/20210401700068-430298",
+  "recordDate": "2026-12-26 02:30"
  }
 ]

@@ -9578,5 +9578,33 @@
   "priority": "A-立即接觸",
   "related": "根基營造(2546)；冠德建設(2520)；東方白石(日本)；駿逸工程；祝周投資；金雨企業(6497)；錦明實業(3230)；綠點高新科技",
   "sources": "https://money.udn.com/money/story/5612/9682683 ; https://www.cna.com.tw/news/afe/202608100243.aspx ; https://tw.stock.yahoo.com/news/%E6%A0%B9%E5%9F%BA-%E5%86%A0%E5%92%8C%E7%B2%BE%E5%AF%86%E9%A0%90%E9%91%84%E6%9D%90%E6%96%99%E5%8F%96%E5%BE%97%E5%BD%B0%E5%8C%96%E7%B8%A3%E6%BA%AA%E5%B7%9E%E9%84%89%E5%9C%9F%E5%9C%B0-%E8%A8%88%E7%B4%844-51%E5%84%84%E5%85%83-084700361.html ; https://uanalyze.com.tw/articles/1389359673 ; https://uanalyze.com.tw/articles/4761859671 ; https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=69bd3f35-c2cf-4e30-9c50-0a5238e92b7b"
+ },
+ {
+  "company": "矽品精密工業",
+  "ticker": "3711(日月光投控子公司)",
+  "eventDate": "2026-11-23",
+  "eventType": "上下游動態",
+  "label": "擴張",
+  "priority": "B-三個月內",
+  "related": "晨禎營造(統編80118749・台中市西區梅川西路一段23號7樓)",
+  "summary": "補記：日月光投控代矽品公告向晨禎營造取得廠務工程兩紙：11/17 公告 22.935 億（契約 115/7/23～116/12/31）、11/23 公告 73.998 億（契約 115/11/21～116/12/31），合計約 96.93 億。案場未載。",
+  "reading": "11 月以來金額最大的兩紙，先前未收進本系統。工期只到 116 年底＝一年多內密集施工；晨禎是台中業者，但公告未載案場，不能當成中部建廠。",
+  "entry": "乙方線：晨禎的料場、工務所、工班住宿需求；先查它目前承造的矽品案場在哪。",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=163019&SPOKE_DATE=20261123&COMPANY_ID=3711;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=3&SPOKE_TIME=165356&SPOKE_DATE=20261117&COMPANY_ID=3711",
+  "recordDate": "2026-12-27 02:30"
+ },
+ {
+  "company": "矽品精密工業",
+  "ticker": "3711(日月光投控子公司)",
+  "eventDate": "2026-12-18",
+  "eventType": "上下游動態",
+  "label": "擴張",
+  "priority": "B-三個月內",
+  "related": "勝義發營造(台中市清水區民族路二段322號);聖暉工程科技5536",
+  "summary": "補記：矽品廠務工程兩紙：12/15 公告向勝義發營造 19.26 億（契約 115/9/25～117/12/31）、12/18 公告向聖暉工程科技 18.65 億（契約 115/12/4～117/12/30）。案場未載。",
+  "reading": "與 12/18 后里七星用地承租同週；公告未載案場，兩者不能直接連起來。",
+  "entry": "併入既有乙方清單：問工務所／備料倉放哪、夠不夠撐到 117 年底。",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=173631&SPOKE_DATE=20261215&COMPANY_ID=3711;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=4&SPOKE_TIME=155846&SPOKE_DATE=20261218&COMPANY_ID=3711",
+  "recordDate": "2026-12-27 02:30"
  }
 ]

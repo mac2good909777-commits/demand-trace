@@ -9858,5 +9858,47 @@
   "related": "晨禎營造（拆除工程承攬・新增）；長瑜企業(86807855)（175 地號賣方・本系統 95 分具名現金買方）；日月光投控(3711)；環電(24790031)（南崗廠出租人・關係人）；矽品精密工業（同集團兄弟・不可互為提案理由）；明基三豐（南屯精科廠賣方・11.5 億）",
   "sources": "https://thaubing.gcaa.org.tw/corp/28990714 ; https://thaubing.gcaa.org.tw/facility/M33A7238 ; https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=95755ad0-ae2a-45ab-a71a-2793b14e2d82 ; https://www.chinatimes.com/realtimenews/20261002001600-260421 ; https://sdd.nat.gov.tw/greenfactory/Industry/IndustryView/299?mid=34&page=1 ; https://twincn.com/item.aspx?no=28990714 ; https://www.ctee.com.tw/news/20250829700813-430601",
   "recordDate": "2026-12-29 03:0x 雲端輪"
+ },
+ {
+  "company": "景碩",
+  "ticker": "3189",
+  "eventDate": "2026-12-29",
+  "eventType": "取得資產",
+  "summary": "12/29 董事會決議授權董事長購置不動產；金額、標的、地點均未揭露。前次為 115/07/31 首次授權、09/18 調整額度。",
+  "reading": "又開一輪購置授權。上一輪最後落在桃園平鎮（區域外）；本次地點未定。",
+  "label": "擴張",
+  "priority": "C-持續觀察",
+  "entry": "被動監看：出現中部標的重訊才啟動。",
+  "related": "",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=1&SPOKE_TIME=181206&SPOKE_DATE=20261229&COMPANY_ID=3189",
+  "recordDate": "2026-12-30 02:45"
+ },
+ {
+  "company": "南茂科技",
+  "ticker": "8150",
+  "eventDate": "2026-12-29",
+  "eventType": "擴產設廠",
+  "summary": "12/29 董事會決議以租地委建興建自動倉儲大樓，契約 16.8 億元（未稅），承造豐澤工程（非關係人）；公告與新聞均未載廠區地點。同日通過 240 億元聯貸。",
+  "reading": "擴產投資落地到廠務建物；地點待查，未證實在竹南。",
+  "label": "擴張",
+  "priority": "C-持續觀察",
+  "entry": "查地點；若在竹南或湖口，切施工期暫存與周邊用地。",
+  "related": "豐澤工程；捷創科技（私募 7.74%）",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=162459&SPOKE_DATE=20261229&COMPANY_ID=8150;https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money",
+  "recordDate": "2026-12-30 02:45"
+ },
+ {
+  "company": "中國石油化學工業開發",
+  "ticker": "1314",
+  "eventDate": "2026-12-29",
+  "eventType": "處分資產",
+  "summary": "12/29 公告高雄市投資性不動產土地處分案未脫標，將持續辦理處分活化；緣由載「充實營運資金」。公告未載面積與底價。",
+  "reading": "標售流標、公司仍明言要變現，資金壓力仍在。高雄標的區域外；可作為頭份分割出售的開口。",
+  "label": "資產活化",
+  "priority": "B-三個月內",
+  "entry": "併入頭份那通電話，不另打。",
+  "related": "",
+  "sources": "https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&stp=1&step=1&SEQ_NO=2&SPOKE_TIME=182853&SPOKE_DATE=20261229&COMPANY_ID=1314",
+  "recordDate": "2026-12-30 02:45"
  }
 ]
